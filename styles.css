@@ -1,0 +1,54 @@
+/* element selectors */
+* {
+    color: purple;
+}
+
+div {
+    color: white;
+}
+
+p {
+    color: green;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* always set height and width in css to avoid jumping once image is fully loaded */
+img {
+    height: auto;
+    width: 500px;
+}
+
+/* class selectors*/
+.alert-text {
+    color: red;
+}
+
+/*ID selectors*/
+#title {
+    background-color: red;
+}
+
+/* grouping selectors with a comma-separated list */
+.read,
+.unread {
+    color: white;
+    background-color: black;
+}
+
+/* chaining selectors to pick out a specific element with the same class */
+.subsection.header {
+    color: red;
+}
+
+.subsection#preview {
+    color: blue;
+}
+
+/* descendant combinators, or selecting for specific elements that are nested within others */
+.ancestor .contents {
+    column-rule-color: pink;
+    background-color: coral;
+}
